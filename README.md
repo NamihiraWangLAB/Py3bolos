@@ -96,6 +96,7 @@ Adjust the gas composition, gas temperature, reduced electric field, and energy 
 | `Phelps/` | N2/O2 collision cross sections and BOLSIG+ comparison output |
 | `samples/` | Computation and plotting examples |
 | `run_basic.ipynb` | Calculation notebook |
+| `attachment_analysis/` | Notebook and figures for O2 attachment, ionization, and net attachment frequency in N2/O2 mixtures |
 | [validate_bolsig.ipynb](validate_bolsig.ipynb) | Executed EEDF, reaction-rate, and transport comparison against the included BOLSIG+ export |
 | `validation/bolsig_comparison_corrected/` | Current comparison tables, figures, and provenance after the reconstruction-sign correction |
 | `validation/bolsig_comparison/` | Archived comparison results before the reconstruction-sign correction |

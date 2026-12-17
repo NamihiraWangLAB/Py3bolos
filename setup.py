@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="bolos",
-    version="1.0.0",
+    version="1.2.0",
     description="A library to solve the Boltzmann equation",
     long_description="",
 

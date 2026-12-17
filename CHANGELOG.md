@@ -1,6 +1,30 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
+
+### Added
+
+- `attachment_analysis/attachment_analysis.ipynb`: a Py3bolos-only notebook
+  for O2 attachment in N2/O2 mixtures (Phelps data). It computes the 2-body
+  and 3-body attachment rate coefficients versus E/N, attachment frequencies
+  at atmospheric density, the net attachment frequency (attachment minus
+  ionization) up to 1000 Td for several N2:O2 compositions, and the
+  attachment/ionization shares. The 3-body third-body convention is selectable
+  (`THIRD_BODY`). Generated figures are stored in
+  `attachment_analysis/figures/`. The notebook is distributed without
+  outputs.
+
+### Documentation
+
+- Described setup from the repository root on Windows, macOS, and Linux
+  (contributed in pull request #10).
+
+### Fixed
+
+- Aligned the package version in `setup.py` with the release tags (it still
+  read `1.0.0` for `1.1.0`).
+
+## 1.1.0
 
 ### Fixed
 
